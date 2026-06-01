@@ -1,0 +1,18 @@
+# Core numerical/data libraries
+numpy
+pandas
+
+# Plotting utilities for hydrographs and calibration diagnostics
+matplotlib
+
+# HTTP clients and USGS data helpers
+requests
+dataretrieval
+rasterio
+tqdm
+gdal==3.4.1
+
+# LLM agent tooling
+openai
+python-dotenv
+
